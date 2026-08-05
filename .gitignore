@@ -1,0 +1,51 @@
+# ---- secrets: never commit real values ----
+.env
+.env.*
+!.env.example
+
+# ---- dependencies ----
+node_modules/
+.pnp
+.pnp.js
+.yarn/install-state.gz
+
+# ---- next.js ----
+.next/
+out/
+build/
+next-env.d.ts
+
+# ---- test / coverage output ----
+coverage/
+playwright-report/
+test-results/
+blob-report/
+.playwright/
+
+# ---- tooling / hosting ----
+.vercel
+.turbo
+*.tsbuildinfo
+.eslintcache
+
+# ---- logs ----
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# ---- os / editor ----
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# ---- local agent / editor config (machine-specific, may contain local paths) ----
+.claude/settings.local.json
+
+# ---- local scratch ----
+tmp/
+scratch/
+*.local
